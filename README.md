@@ -64,7 +64,7 @@ Then run `/mcp` in Claude Code and sign in.
 - `get_episode_transcript` - Get a single episode's transcript.
 - `refresh_pod` - Pull the latest episodes for a show.
 - `reset_episode` - Re-fetch the transcript for an episode or video.
-- `retry_podcast` - Retry a show that failed to process.
+- `retry_podcast` - Retry a show, or one episode by title, that failed to process.
 - `check_pod_credits` - Check your transcription-minute balance.
 - `buy_credits` - Buy more transcription minutes.
 
