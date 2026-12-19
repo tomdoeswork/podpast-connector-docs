@@ -55,18 +55,24 @@ Then run `/mcp` in Claude Code and sign in.
 
 ## Tools
 
+These only look things up:
+
 - `search_podcasts` - Find a podcast by name.
 - `analyze_podcast` - Check how many episodes are available for a show before adding it.
-- `add_to_pod` - Add a show to your Pod.
 - `ask_pod` - Ask a question across the shows you follow and get a cited answer.
 - `search_pod` - Search your Pod and get ranked transcript passages with timestamps.
 - `get_pod_info` - See what is in your Pod.
-- `get_episode_transcript` - Get a single episode's transcript.
-- `refresh_pod` - Pull the latest episodes for a show.
-- `reset_episode` - Re-fetch the transcript for an episode or video.
-- `retry_podcast` - Retry a show, or one episode by title, that failed to process.
+- `get_episode_excerpts` - Get short timestamped excerpts from one episode or video, with a link to the original. It never returns the complete transcript.
 - `check_pod_credits` - Check your transcription-minute balance.
-- `buy_credits` - Buy more transcription minutes.
+
+These change something:
+
+- `add_to_pod` - Adds a podcast, a YouTube channel or a video to your Pod. If you choose paid transcription, it uses your transcription minutes.
+- `refresh_pod` - Checks a podcast for new episodes and adds them.
+- `retry_podcast` - Retries a show, or one episode by title, that failed to process. If you choose paid transcription, it uses your transcription minutes.
+- `reset_episode` - Deletes the stored transcript of one episode or video and fetches it again from the source. Transcripts are stored once for everyone who follows the show, so it is briefly unavailable to all of them.
+
+No tool can take a payment, send a message, publish anything or change who has access to your account. Plans and transcription minutes are sold only on podpast.ai.
 
 ## Pricing
 

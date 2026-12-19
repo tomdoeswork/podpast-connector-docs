@@ -1,6 +1,6 @@
 {
   "name": "podpast",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Ask Claude questions across the podcasts and YouTube channels you follow. Answers cite the episode and timestamp.",
   "author": {
     "name": "PodPast",

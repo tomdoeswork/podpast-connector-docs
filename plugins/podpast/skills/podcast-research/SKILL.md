@@ -12,7 +12,7 @@ PodPast is the user's library of podcast and YouTube transcripts (their "Pod"). 
 - A question about what the shows said: `ask_pod`. It returns a cited answer. Keep the citations and links when you show it.
 - An exact quote or passage: `search_pod`. It returns ranked passages with timestamps.
 - What is in the library, or whether a show finished processing: `get_pod_info`.
-- The full text of one episode, for summarizing or quoting at length: `get_episode_transcript`.
+- Passages from one named episode: `get_episode_excerpts`, with `topic` for a subject. It returns short excerpts and a link, never the complete transcript.
 
 ## Adding a show
 
@@ -24,4 +24,4 @@ A YouTube channel or video link goes straight to `add_to_pod`.
 
 ## Costs
 
-Adding episodes that already have a transcript is free. Paid transcription uses the user's transcription minutes; confirm with the user before choosing it. `buy_credits` only returns a checkout link; the user pays on podpast.ai.
+Adding episodes that already have a transcript is free. Paid transcription uses the user's transcription minutes; confirm with the user before choosing it. More minutes are sold only at https://podpast.ai/pricing.
