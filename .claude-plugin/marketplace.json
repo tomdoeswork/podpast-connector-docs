@@ -12,7 +12,7 @@
       "name": "podpast",
       "source": "./plugins/podpast",
       "description": "Ask Claude questions across the podcasts and YouTube channels you follow. Answers cite the episode and timestamp.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "category": "productivity",
       "homepage": "https://podpast.ai/features/claude-code"
     }

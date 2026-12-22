@@ -59,7 +59,7 @@ These only look things up:
 
 - `search_podcasts` - Find a podcast by name.
 - `analyze_podcast` - Check how many episodes are available for a show before adding it.
-- `ask_pod` - Ask a question across the shows you follow and get a cited answer.
+- `ask_pod` - Ask a question across the shows you follow and get a cited answer. A separate AI model, a Claude model run by Anthropic, writes the answer.
 - `search_pod` - Search your Pod and get ranked transcript passages with timestamps.
 - `get_pod_info` - See what is in your Pod.
 - `get_episode_excerpts` - Get short timestamped excerpts from one episode or video, with a link to the original. It never returns the complete transcript.
@@ -73,6 +73,14 @@ These change something:
 - `reset_episode` - Deletes the stored transcript of one episode or video and fetches it again from the source. Transcripts are stored once for everyone who follows the show, so it is briefly unavailable to all of them.
 
 No tool can take a payment, send a message, publish anything or change who has access to your account. Plans and transcription minutes are sold only on podpast.ai.
+
+## AI services PodPast uses
+
+- **Anthropic writes the `ask_pod` answer.** PodPast sends your question and the matching transcript passages to Anthropic's API. A Claude model run by Anthropic writes the cited answer there, separately from the Claude you are chatting with, and PodPast returns it to your chat.
+- **OpenAI powers the search.** PodPast sends your question or search text to OpenAI's API, which turns it into numbers used to find matching passages. OpenAI does not write any part of the answer.
+- **Deepgram transcribes audio.** This happens only when you choose paid transcription for a podcast episode that has no free transcript.
+
+Privacy policy: https://podpast.ai/privacy
 
 ## Pricing
 
